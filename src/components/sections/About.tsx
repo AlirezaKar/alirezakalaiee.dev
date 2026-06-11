@@ -1,4 +1,4 @@
-import { about } from "@/data/portfolio";
+import { about, technicalSkills } from "@/data/portfolio";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 
 export function About() {
@@ -9,6 +9,14 @@ export function About() {
         {about.map((paragraph) => (
           <p key={paragraph.slice(0, 40)}>{paragraph}</p>
         ))}
+        <div>
+          <p className="text-foreground">Technical Skills:</p>
+          <ul className="mt-2 list-disc space-y-1 pl-5">
+            {technicalSkills.map((skill) => (
+              <li key={skill}>{skill}</li>
+            ))}
+          </ul>
+        </div>
       </div>
     </section>
   );

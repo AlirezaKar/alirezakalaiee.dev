@@ -48,6 +48,20 @@ export const about = [
   "Currently, I am seeking opportunities to further develop my skills in backend development, full-stack web engineering, and software development while continuing my academic studies.",
 ];
 
+export const technicalSkills = [
+  "Python",
+  "Django & Django REST Framework",
+  "PostgreSQL & SQLite",
+  "REST APIs",
+  "HTML5, CSS, Bootstrap",
+  "React & Next.js",
+  "OpenCV & YOLO",
+  "Git & GitHub",
+  "Vibe Coding",
+  "Linux & Windows",
+  "WordPress Headless WordPress Implementation",
+];
+
 export const skills: Skill[] = [
   { name: "Vibe Coding", icon: "/icons/skills/vs_code.svg" },
   { name: "Next.js", icon: "/icons/skills/nextjs.svg" },
