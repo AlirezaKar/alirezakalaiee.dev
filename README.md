@@ -1,5 +1,17 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Preview
+
+[Open the portfolio on Vercel](https://alirezakalaiee-dev.vercel.app/)
+
+[Watch the walkthrough (MP4)](docs/preview/walkthrough.mp4?raw=true) to see the portfolio overview, experience, and education.
+
+https://github.com/user-attachments/assets/d8c116b4-e61d-43b2-bd22-176a4851d387
+
+| Desktop | Experience | Mobile |
+| --- | --- | --- |
+| ![Portfolio home page at desktop width](docs/preview/desktop.png) | ![Portfolio experience section](docs/preview/experience.png) | ![Portfolio profile at mobile width](docs/preview/mobile.png) |
+
 ## Getting Started
 
 First, run the development server:
